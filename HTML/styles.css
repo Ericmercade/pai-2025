@@ -1,0 +1,53 @@
+/* Reset básico */
+body {
+  background: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Cabecera: logo a la izquierda y menú a la derecha */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+/* Menú horizontal */
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Imagen grande tipo banner */
+.hero img {
+  width: 100%;   /* Ocupa todo el ancho */
+  height: auto;  /* Mantiene proporción */
+  display: block;
+}
+
+/* Galería con 3 columnas */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
